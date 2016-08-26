@@ -1,3 +1,13 @@
+### **Versão 0.2.1**
+
+### Histórico da Revisão
+
+| Data       | Versão | Descrição                                                                      | Autor         |
+|------------|--------|--------------------------------------------------------------------------------|---------------|
+| 19/08/2016 | 0.1    | Ínicio das seções: Introdução, Finalidade, Motivação e Oportunidade de Negócio | Eduardo Vital |
+| 25/08/2016 | 0.2    | Melhoria das seções: Finalidade, Motivação, Oportunidade de Negócio            | Eduardo Vital |
+| 26/08/2016 | 0.2.1  | Inclusão do Histórico de Revisão                                               | Eduardo Vital |
+
 Introdução
 ==========
 
