@@ -1,4 +1,4 @@
-### **Versão 0.2.2**
+### **Versão 0.3**
 
 ### Histórico da Revisão
 
@@ -8,6 +8,8 @@
 | 25/08/2016 | 0.2    | Melhoria das seções: Finalidade, Motivação, Oportunidade de Negócio            | Eduardo Vital |
 | 26/08/2016 | 0.2.1  | Inclusão do Histórico de Revisão                                               | Eduardo Vital |
 | 26/08/2016 | 0.2.2  | Alteração na estrutura do documento                                            | Eduardo Vital |
+| 26/08/2016 | 0.2.3  | Inclusão da subseção Escopo                                                    | Eduardo Vital |
+| 26/08/2016 | 0.3    | Criação do Diagrama de Fishbone                                                | Eduardo Vital |
 
 1\. Introdução
 ==============
@@ -23,6 +25,11 @@ A finalidade desse documento é esclarecer a motivação para a criação desse 
 --------------
 
 Com a crise econômica que assola o Brasil, o comércio vem sofrendo com a diminuição da renda do cidadão brasileiro, o que culmina na diminuição na procura por bens e serviços. Nesse cenário, sistemas de informação tem um importante papel na redução de custos operacionais e na captação e retenção de clientes, servindo também como um importante diferencial para competir com os concorrentes.
+
+1.3. Escopo
+-----------
+
+A aplicação Sala de Espera tem como foco prover um ambiente virtual de agendamento e pagamento de serviços, e gerenciamento financeiro do Salão de Beleza Motta's Cabeleireiros, localizado em Brasília.
 
 2\. Posicionamento
 ==================
@@ -41,3 +48,12 @@ A Sala de Espera também proporcionará a possibilidade do Salão Motta's Cabele
 A inclusão de gamificação no Sala de Espera proporcionará a possibilidade do Salão Motta's Cabeleireiros ter uma visibilidade maior nas redes sociais, através de compartilhamento de conquistas e distintivos pelos usuários.
 
 Sendo assim, o Salão Motta's Cabeleireiros através do Sala de Espera conseguirá se posicionar como um salão de vanguarda, sendo uma refêrencia no segmento.
+
+2.2. Diagrama de Fishbone
+-------------------------
+
+Para descobrir o problema do Salão de Beleza Motta's Cabeleireiros, foi realizado uma entrevista com o cliente, resultando no Diagrama de Fishbone abaixo:
+
+![Diagrama de Fishbone](https://github.com/vital-edu/sala-de-espera/wiki/images/fishbone.png)
+
+Foram elencados vários problemas, desde o gerenciamento financeiro, até a captação de novos clientes. Após uma análise junto ao cliente, chegou-se a conclusão de que a insatisfação dos clientes em relação ao atendimento, junto com a insatisfação dos funcionários na forma como os serviços e recursos financeiros eram gerenciados, adviam do mal gerenciamento dos serviços prestados pelo salão de beleza.
