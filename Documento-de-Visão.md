@@ -1,4 +1,4 @@
-### **Versão 0.2.1**
+### **Versão 0.2.2**
 
 ### Histórico da Revisão
 
@@ -7,24 +7,28 @@
 | 19/08/2016 | 0.1    | Ínicio das seções: Introdução, Finalidade, Motivação e Oportunidade de Negócio | Eduardo Vital |
 | 25/08/2016 | 0.2    | Melhoria das seções: Finalidade, Motivação, Oportunidade de Negócio            | Eduardo Vital |
 | 26/08/2016 | 0.2.1  | Inclusão do Histórico de Revisão                                               | Eduardo Vital |
+| 26/08/2016 | 0.2.2  | Alteração na estrutura do documento                                            | Eduardo Vital |
 
-Introdução
-==========
+1\. Introdução
+==============
 
 Em uma sociedade que utiliza cada vez mais a tecnologia da informação para automatizar e facilitar atividades que não requerem pensamento crítico ou criativo, nota-se a necessidade de se pensar em um sistema que atenda as demandas de um comércio de Salão de Beleza, a fim de reduzir o número de atividades que não sejam objetivamente cuidar da beleza do cliente, focando na atividade fim do salão.
 
-Finalidade
-==========
+1.1. Finalidade
+---------------
 
 A finalidade desse documento é esclarecer a motivação para a criação desse sistema, bem como todos os envolvidos com o mesmo e as necessidades do cliente que devem ser atendidas pelo sistema.
 
-Motivação
-=========
+1.2. Motivação
+--------------
 
 Com a crise econômica que assola o Brasil, o comércio vem sofrendo com a diminuição da renda do cidadão brasileiro, o que culmina na diminuição na procura por bens e serviços. Nesse cenário, sistemas de informação tem um importante papel na redução de custos operacionais e na captação e retenção de clientes, servindo também como um importante diferencial para competir com os concorrentes.
 
-Oportunidade de Negócio
-=======================
+2\. Posicionamento
+==================
+
+2.1. Oportunidade de Negócio
+----------------------------
 
 Através do Sala de Espera, o salão de beleza Motta's Cabeleireiros procura entrar na era da informação, criando não apenas um site institucional, mas um sistema web que seja um diferencial no ramo, reduzindo os custos de operação do comércio, atraindo novos clientes, e melhorando o atendimento dos atuais clientes.
 
