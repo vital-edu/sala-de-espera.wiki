@@ -1,4 +1,4 @@
-### **Versão 1.0.0**
+### **Versão 1.1.0**
 
 ### Histórico da Revisão
 
@@ -11,6 +11,7 @@
 | 26/08/2016 | 0.2.3  | Inclusão da subseção Escopo                                                    | Eduardo Vital |
 | 26/08/2016 | 0.3.0  | Criação do Diagrama de Fishbone                                                | Eduardo Vital |
 | 26/08/2016 | 1.0.0  | Versão inicial do documento de visão                                           | Eduardo Vital |
+| 27/08/2016 | 1.1.0  | Adicionado Recursos do Produto                                                 | Eduardo Vital |
 
 1\. Introdução
 ==============
@@ -153,3 +154,18 @@ Com isso, espera-se:
 O Sala de Espera é o primeiro sistema web dedicado exclusivamente para o atendimento de comércios prestadores de serviço, tendo como foco inicial o Salão de Beleza Motta's Cabeleireiros. Busca-se, através do Sala de Espera, inovar num setor carente de soluções em TI.
 
 A partir desse primeiro experimento com o Salão de Beleza Motta's Cabeleireiros, o Sala de Espera poderá ser ampliado e ser oferecido a outrs comércios que possuam as mesmas necessidades.
+
+4\. Recursos do Produto
+=======================
+
+1.	**Gerenciamento de Usuários:** o sistema deverá permitir o cadastro e edição de usuários, respeitando os diferentes papéis.
+2.	**Gerenciamento de Serviços:** o Administrador poderá gerenciar os diferentes serviços prestados pelo estabelecimento, e os Funcionários poderão gerenciar os horários que dispões para a realização dos serviços
+3.	**Visualizar Agenda:** os usuários do sistema poderão visualizar a agenda do salão, podendo saber quais horários de cada funcionário está vago.
+4.	**Agendar Serviço:** o Cliente poderá realizer o agendamento de serviço online escolhendo o funcionário e horário de sua preferência.
+5.	**Realizar Pagamento:** o Cliente realizará o pagamento após a confirmação do agendamento de serviço.
+6.	**Perfil de Usuário:** cada usuário terá um perfil que poderá ser visualizado seguindo suas opções de privacidade.
+7.	**Classificação e Crítica:** os Clientes poderão classificar o serviço prestado por cada funcionário de forma objetivo e/ou subjetiva.
+8.	**Conquistas:** haverá conquistas por serviços comprados para os Clientes e conquistas por serviços prestados para os Funcionários.
+9.	**Ranking:** haverá um ranking para classificar os Clientes que mais compram serviços e outro ranking para classificar os funcionários que mais vendem serviços.
+
+Os recursos acima estão ordenados por prioridade. O projeto, terá uma release inicial programada para o dia 20/11/2016, e, por tanto, não se espera concluir todos os recursos acima descritos até essa data inicial.
