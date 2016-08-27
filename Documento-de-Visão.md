@@ -1,15 +1,16 @@
-### **Versão 0.3**
+### **Versão 1.0.0**
 
 ### Histórico da Revisão
 
 | Data       | Versão | Descrição                                                                      | Autor         |
 |------------|--------|--------------------------------------------------------------------------------|---------------|
-| 19/08/2016 | 0.1    | Ínicio das seções: Introdução, Finalidade, Motivação e Oportunidade de Negócio | Eduardo Vital |
-| 25/08/2016 | 0.2    | Melhoria das seções: Finalidade, Motivação, Oportunidade de Negócio            | Eduardo Vital |
+| 19/08/2016 | 0.1.0  | Ínicio das seções: Introdução, Finalidade, Motivação e Oportunidade de Negócio | Eduardo Vital |
+| 25/08/2016 | 0.2.0  | Melhoria das seções: Finalidade, Motivação, Oportunidade de Negócio            | Eduardo Vital |
 | 26/08/2016 | 0.2.1  | Inclusão do Histórico de Revisão                                               | Eduardo Vital |
 | 26/08/2016 | 0.2.2  | Alteração na estrutura do documento                                            | Eduardo Vital |
 | 26/08/2016 | 0.2.3  | Inclusão da subseção Escopo                                                    | Eduardo Vital |
-| 26/08/2016 | 0.3    | Criação do Diagrama de Fishbone                                                | Eduardo Vital |
+| 26/08/2016 | 0.3.0  | Criação do Diagrama de Fishbone                                                | Eduardo Vital |
+| 26/08/2016 | 1.0.0  | Versão inicial do documento de visão                                           | Eduardo Vital |
 
 1\. Introdução
 ==============
@@ -57,3 +58,98 @@ Para descobrir o problema do Salão de Beleza Motta's Cabeleireiros, foi realiza
 ![Diagrama de Fishbone](https://github.com/vital-edu/sala-de-espera/wiki/images/fishbone.png)
 
 Foram elencados vários problemas, desde o gerenciamento financeiro, até a captação de novos clientes. Após uma análise junto ao cliente, chegou-se a conclusão de que a insatisfação dos clientes em relação ao atendimento, junto com a insatisfação dos funcionários na forma como os serviços e recursos financeiros eram gerenciados, adviam do mal gerenciamento dos serviços prestados pelo salão de beleza.
+
+2.3. Descrição do Problema
+--------------------------
+
+| O problema de         | mal gerenciamento dos serviços vendidos                                                |
+|-----------------------|----------------------------------------------------------------------------------------|
+| afeta                 | clientes e funcionários                                                                |
+| cujo impacto é        | a redução de clientes e dificuldade em manter os funcionários                          |
+| uma boa solução seria | criar um sistema que pudesse gerenciar todos os serviços vendidos pelo estabelecimento |
+
+2.4. Sentença de Posição do Produto
+-----------------------------------
+
+| Para            | o Salão Motta's Cabeleireiros                                                                |
+|-----------------|----------------------------------------------------------------------------------------------|
+| que             | necessita melhorar o gerenciamento e oferta de serviços                                      |
+| o               | Sala de Espera                                                                               |
+| que             | auxiliará o gerenciamento e oferta de serviços                                               |
+| Ao contrário do | atendimento e gerenciamento manual                                                           |
+| nosso produto   | automatizará o processo de agendamento e pagamento de serviços de forma confiável e amigável |
+
+3\. Descrição dos Envolvidos e dos Usuários
+===========================================
+
+3.1. Resumo dos Envolvidos
+--------------------------
+
+| Nome          | Descrição                                       | Responsabilidades                                                    |
+|---------------|-------------------------------------------------|----------------------------------------------------------------------|
+| Desenvolvedor | Aluno da disciplina de Desenho de Software      | Planejar e desenvolver o software                                    |
+| Professor     | Professora da disciplina de Desenho de Software | Acompanhar e avaliar a execução do projeto                           |
+| Cliente       | Proprietário do Salão Motta's Cabeleireiros     | Expor suas neccessidades e validar a solução em todas as suas etapas |
+
+3.2. Resumo dos Usuários
+------------------------
+
+| Nome          | Descrição                 | Responsabilidades                                                                                                       |
+|---------------|---------------------------|-------------------------------------------------------------------------------------------------------------------------|
+| Administrador | Gestor do salão de beleza | Definir preço dos serviços, contratar/demitir funcionário, gerenciar finanças, garantir qualidade dos serviços vendidos |
+| Funcionário   | Executor do serviço       | Executar serviço, informar horários de trabalho                                                                         |
+| Cliente       | Comprador do serviço      | Solicitar, marcar e pagar serviço serviço                                                                               |
+| Visitante     | Novo cliente em potencial | Conhecer o estabelecimento e os serviços ofertados                                                                      |
+
+3.3. Ambiente do Usuário
+------------------------
+
+Inicialmente o software estará disponível apenas para utilização em navegadores web. Embora seja esperado sua compatibilidade com todos os navegadores modernos, o sistema será testado e validado apenas nos navegadores e sistemas operacionais:
+
+| Navegador      | Versão        | Sistema Operacional       |
+|----------------|---------------|---------------------------|
+| Google Chrome  | 52.0.2743.116 | GNU/Linux Mint 18, 64-bit |
+| Google Chrome  | 52.0.2743.116 | Windows 10                |
+| Google Chrome  | 52.0.2743.98  | Android 5.0               |
+| Mozila Firefox | 48.0          | GNU/Linux Mint 18, 64-bit |
+| Mozila Firefox | 48.0.2        | Windows 10                |
+| Mozila Firefox | 48.0          | Android 5.0               |
+
+3.4 Principais Necessidades dos Usuários ou dos Envolvidos
+----------------------------------------------------------
+
+| Necessidade            | Solução Atual                                                                                                                                                                             | Solução Proposta                                                                                                                                                                |
+|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Atendimento            | Um Funcionário (de preferência, livre) precisa atender o telefone ou receber o cliente pessoalmente e informá-lo sobre os horários e funcionários disponíveis.                            | O cliente irá realizar seu próprio atendimento sem necessidade de interagir com um funcionário. Isso poderá ser feito em casa ou através de um totem, dentro do estabelecimento |
+| Agendamento de serviço | Agendamento registrado em uma folha \[[1](#1---modelo-de-folha-de-marcação-de-consulta)\]                                                                                                 | Agenda eletrônica em que o cliente poderá visualizar os horários e funcionários disponíveis                                                                                     |
+| Pagamento do serviço   | O Administrador (que também é funcionário), precisa às vezes interromper seu serviço para receber o pagamento do cliente, tendo que confirmar com o funcionário qual serviço foi prestado | O cliente irá realizar o pagamaento online logo após confirmação do agendamento de serviço.                                                                                     |
+| Acompanhar faturamento | Registro de entrada e saída feito em um caderno                                                                                                                                           | Criar relatórios digitais que informem dados sobre funcionários, tipos de serviços, e clientes, em intervalos diários, semanais, mensais e anuais                               |
+
+### [1] - Modelo de folha de marcação de consulta:
+
+![Diagrama de Fishbone](https://github.com/vital-edu/sala-de-espera/wiki/images/planilha.png)
+
+4\. Visão Geral do Produto
+==========================
+
+4.1. Perspectiva do Produto
+---------------------------
+
+O Sala de Espera atuará em 3 áreas:
+
+1.	Institucional
+	-	Informações sobre o salão: localização, fotos, serviços prestados, funcionários
+2.	Atendimento
+	-	Auto atendimento: o próprio cliente será o responsável por visualizar os horários e funcionários disponíveis
+3.	Gerenciamento Financeiro
+	-	Gráficos e relatórios: o Administrador conseguirá visualizar estatísticas sobre quais serviços foram realizados, quanto que cada funcionário trabalhou
+
+Com isso, espera-se:
+
+-	Atrair novos clientes, que poderão encontrar o salão de beleza através de campanhas de marketing online
+-	Facilitar e melhorar o atendimento, com a possibilidade do cliente poder realizar seu próprio atendimento e poder visualizar os horários disponíveis
+-	Melhorar o controle financeiro do salão, podendo realizar a rastreabilidade dos ganhos por cada serviço prestado, e tendo informações mais precisas sobre o desempenho do salão, ajudando nas decisões de negócio
+
+O Sala de Espera é o primeiro sistema web dedicado exclusivamente para o atendimento de comércios prestadores de serviço, tendo como foco inicial o Salão de Beleza Motta's Cabeleireiros. Busca-se, através do Sala de Espera, inovar num setor carente de soluções em TI.
+
+A partir desse primeiro experimento com o Salão de Beleza Motta's Cabeleireiros, o Sala de Espera poderá ser ampliado e ser oferecido a outrs comércios que possuam as mesmas necessidades.
