@@ -19,7 +19,7 @@
 	-	Atende qualquer um
 	-	Diz o horário
 	-	Encontra algum horário que a satisfaça
-	-	Disponibila horários disponíveis
+	-	Disponibiliza horários disponíveis
 	-	Manicure tem prioridade sobre horário
 	-	Há funcionários que não atendem horário marcado(corte)
 	-	Maioria marca horário (+90%)
