@@ -6,9 +6,6 @@
 |------------|--------|------------------------------------|---------------|
 | 01/09/2016 | 0.1.0  | Adicionado Diagrama de Caso de Uso | Eduardo Vital |
 
-Diagrama de Caso de Uso
-=======================
-
 Introdução
 ==========
 

@@ -5,9 +5,6 @@
 | 31/08/2016 | 1.0.0  | Modelo de Domínio Inicial      | Eduardo Vital |
 | 01/09/2016 | 1.1.0  | Adicionado atributo em Serviço | Eduardo Vital |
 
-Modelo de Domínio
-=================
-
 Versão 1.1
 ----------
 
