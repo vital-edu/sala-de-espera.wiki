@@ -14,6 +14,11 @@ Gerência de Projeto
 
 -	[Planejamento](Planejamento)
 
+Análise e Design
+----------------
+
+-	[Diagramas de Sequência](Diagramas-de-Sequência)
+
 Reuniões
 --------
 

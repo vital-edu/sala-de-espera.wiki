@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.2">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLSequenceAllInOne</id>
+    <coordinates>
+      <x>0</x>
+      <y>0</y>
+      <w>1040</w>
+      <h>1420</h>
+    </coordinates>
+    <panel_attributes>title=Diagrama de Sequência do Sistema: Visão do Usuário
+obj=: Visitante~v ACTOR EXECUTION
+obj=: Sistema~s
+obj=: Serviço de Pagamento~p
+
+on=s
+v-&gt;&gt;&gt;s : visualizarServiços()
+s.&gt;v : lista de serviços com lista de horários disponíveis
+v-&gt;&gt;&gt;s : realizarCadastro()
+s.&gt;v : formulario de cadastro
+v-&gt;&gt;&gt;s : cadastrarUsuário(email, senha, cpf)
+s.&gt;v : confirmação de cadastro
+v-&gt;&gt;&gt;s : realizarLogin(email, senha)
+s.&gt;v : confirmação de login
+
+combinedFragment=loop~cf s v; v:        [mais serviços]
+	v-&gt;&gt;&gt;s : detalheServiço()
+	s.&gt;v : lista de funcionários e horários disponíveis
+	v-&gt;&gt;&gt;s : contratarServiço(idServiço, horario);--;
+
+s.&gt;v : formulario de pagamento
+on=p
+s-&gt;&gt;&gt;p : validarDadosPagamento()
+p.&gt;s : confirmação de dados de pagamento
+s-&gt;&gt;&gt;p : confirmarCompra()
+p.&gt;s : confirmação de compra
+s.&gt;v : confirmação de compra
+off=p
+off=s
+off=v
+
+
+on=v
+on=s
+v-&gt;&gt;&gt;s : confirmarServiçoRealizado(idServiço)
+s.&gt;v : confirmação de serviço realizado
+off=s
+off=v
+
+on=v
+on=s
+v-&gt;&gt;&gt;s : avaliarServiço(idServiço)
+s.&gt;v : confirmação de avaliação
+off=s
+off=v
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>
