@@ -1,9 +1,15 @@
-## Requisitos
-- [Documento de Visão](Documento de Visão)
+Requisitos
+----------
 
-## Gerência de Projeto
-- [Planejamento](Planejamento)
+-	[Documento de Visão](Documento-de-Visão)
+-	[Modelo de Caso de Uso](Modelo-de-Caso-de-Uso)
 
-## Reuniões
-- [14/08/2016](Reunião 1)
+Gerência de Projeto
+-------------------
 
+-	[Planejamento](Planejamento)
+
+Reuniões
+--------
+
+-	[14/08/2016](Reunião-1)
