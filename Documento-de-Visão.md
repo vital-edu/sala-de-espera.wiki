@@ -12,6 +12,7 @@
 | 26/08/2016 | 0.3.0  | Criação do Diagrama de Fishbone                                                | Eduardo Vital |
 | 26/08/2016 | 1.0.0  | Versão inicial do documento de visão                                           | Eduardo Vital |
 | 27/08/2016 | 1.1.0  | Adicionado Recursos do Produto                                                 | Eduardo Vital |
+| 04/09/2016 | 1.1.1  | Correções de redação e validação com cliente                                   | Eduardo Vital |
 
 1\. Introdução
 ==============
@@ -99,7 +100,7 @@ Foram elencados vários problemas, desde o gerenciamento financeiro, até a capt
 |---------------|---------------------------|-------------------------------------------------------------------------------------------------------------------------|
 | Administrador | Gestor do salão de beleza | Definir preço dos serviços, contratar/demitir funcionário, gerenciar finanças, garantir qualidade dos serviços vendidos |
 | Funcionário   | Executor do serviço       | Executar serviço, informar horários de trabalho                                                                         |
-| Cliente       | Comprador do serviço      | Solicitar, marcar e pagar serviço serviço                                                                               |
+| Cliente       | Comprador do serviço      | Solicitar, marcar e pagar serviços                                                                                      |
 | Visitante     | Novo cliente em potencial | Conhecer o estabelecimento e os serviços ofertados                                                                      |
 
 3.3. Ambiente do Usuário
@@ -123,7 +124,7 @@ Inicialmente o software estará disponível apenas para utilização em navegado
 |------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Atendimento            | Um Funcionário (de preferência, livre) precisa atender o telefone ou receber o cliente pessoalmente e informá-lo sobre os horários e funcionários disponíveis.                            | O cliente irá realizar seu próprio atendimento sem necessidade de interagir com um funcionário. Isso poderá ser feito em casa ou através de um totem, dentro do estabelecimento |
 | Agendamento de serviço | Agendamento registrado em uma folha \[[1](#1---modelo-de-folha-de-marcação-de-consulta)\]                                                                                                 | Agenda eletrônica em que o cliente poderá visualizar os horários e funcionários disponíveis                                                                                     |
-| Pagamento do serviço   | O Administrador (que também é funcionário), precisa às vezes interromper seu serviço para receber o pagamento do cliente, tendo que confirmar com o funcionário qual serviço foi prestado | O cliente irá realizar o pagamaento online logo após confirmação do agendamento de serviço.                                                                                     |
+| Pagamento do serviço   | O Administrador (que também é funcionário), precisa às vezes interromper seu serviço para receber o pagamento do cliente, tendo que confirmar com o funcionário qual serviço foi prestado | O cliente irá realizar o pagamaento online do serviço que deseja comprar                                                                                                        |
 | Acompanhar faturamento | Registro de entrada e saída feito em um caderno                                                                                                                                           | Criar relatórios digitais que informem dados sobre funcionários, tipos de serviços, e clientes, em intervalos diários, semanais, mensais e anuais                               |
 
 ### [1] - Modelo de folha de marcação de consulta:
