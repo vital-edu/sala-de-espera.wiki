@@ -1,4 +1,4 @@
-### **Versão 0.2.1**
+### **Versão 0.3.2**
 
 ### Histórico da Revisão
 
@@ -10,6 +10,7 @@
 | 04/09/2016 | 0.2.1  | Atualizado o Diagrama de Caso de Uso           | Eduardo Vital |
 | 04/09/2016 | 0.3.0  | Adicionado descrução dos atores do sistema     | Eduardo Vital |
 | 04/09/2016 | 0.3.1  | Adicionado Resumo de Casos de Uso prioritários | Eduardo Vital |
+| 04/09/2016 | 0.3.2  | Corrigindo Diagrama de Caso de Uso             | Eduardo Vital |
 
 Introdução
 ==========
@@ -23,13 +24,14 @@ Diagrama de Caso de Uso
 
 ### Versão 2.1
 
-![Diagrama de Caso de Uso - v2](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagram_v2.1.png)
+![Diagrama de Caso de Uso - v2.2](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagram_v2.2.png)
 
 ### Versões antigas
 
--	[Diagrama de Caso de Uso: versão 1.0](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagram_v1.png)
+-	[Diagrama de Caso de Uso: versão 1.0](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagram_v1.0.png)
 -	[Diagrama de Caso de Uso: versão 1.1](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagram_v1.1.png)
--	[Diagrama de Caso de Uso: versão 2.0](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagram_v2.png)
+-	[Diagrama de Caso de Uso: versão 2.0](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagram_v2.0.png)
+-	[Diagrama de Caso de Uso: versão 2.1](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagram_v2.1.png)
 
 Atores
 ======
