@@ -1,4 +1,4 @@
-### **Versão 1.1.0**
+### **Versão 1.1.2**
 
 ### Histórico da Revisão
 
@@ -13,6 +13,7 @@
 | 26/08/2016 | 1.0.0  | Versão inicial do documento de visão                                           | Eduardo Vital |
 | 27/08/2016 | 1.1.0  | Adicionado Recursos do Produto                                                 | Eduardo Vital |
 | 04/09/2016 | 1.1.1  | Correções de redação e validação com cliente                                   | Eduardo Vital |
+| 04/09/2016 | 1.1.2  | Correções no Diagrama de Fishbone                                              | Eduardo Vital |
 
 1\. Introdução
 ==============
