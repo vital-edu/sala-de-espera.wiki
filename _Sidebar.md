@@ -3,7 +3,12 @@ Requisitos
 
 -	[Documento de Visão](Documento-de-Visão)
 -	[Modelo de Caso de Uso](Modelo-de-Caso-de-Uso)
-	-	[UC1](UC01)
+	-	[UC1 - Visualizar Serviço](UC01)
+	-	[UC2 - Visualizar Serviço como Visitante](UC02)
+	-	[UC3 - Visualizar Serviço como Cliente](UC03)
+	-	[UC4 - Visualizar Agenda](UC04)
+	-	[UC5 - Visualizar Agenda do Salão](UC05)
+	-	[UC6 - Cadastrar Cliente](UC06)
 -	[Regras de Negócio](Regras-de-Negócio)
 
 Modelagem de Negócio
