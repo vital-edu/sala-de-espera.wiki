@@ -4,6 +4,7 @@
 |------------|--------|--------------------------------|---------------|
 | 31/08/2016 | 1.0.0  | Modelo de Domínio Inicial      | Eduardo Vital |
 | 01/09/2016 | 1.1.0  | Adicionado atributo em Serviço | Eduardo Vital |
+| 07/09/2016 | 1.1.1  | Alterando caminho para imagem  | Eduardo Vital |
 
 Versão 1.1
 ----------
@@ -13,4 +14,4 @@ Versão 1.1
 Versão 1
 --------
 
-![Modelo de Domínio - v1](https://github.com/vital-edu/sala-de-espera/wiki/images/domain_model_v1.png)
+![Modelo de Domínio - v1](https://github.com/vital-edu/sala-de-espera/wiki/images/domain_model_v1.0.png)
