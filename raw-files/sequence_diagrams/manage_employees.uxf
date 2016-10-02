@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.2">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLSequenceAllInOne</id>
+    <coordinates>
+      <x>20</x>
+      <y>0</y>
+      <w>530</w>
+      <h>620</h>
+    </coordinates>
+    <panel_attributes>title=Gerenciar Funcionários
+obj=: Administrador~v ACTOR EXECUTION
+obj=: Sistema~s
+
+on=s
+combinedFragment=loop~cf s v; v: [adicionar]
+	v-&gt;&gt;&gt;s : 1.1: listarFuncionarios()
+	s.&gt;v : lista de funcionarios
+	v-&gt;&gt;&gt;s : 1.2: criarFuncionario()
+	s.&gt;v : formulario
+	v-&gt;&gt;&gt;s : 1.3: salvarfuncionario(nome, cpf, rg, email)
+	s.&gt;v : confirmação de salvamento
+--;
+off=s
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

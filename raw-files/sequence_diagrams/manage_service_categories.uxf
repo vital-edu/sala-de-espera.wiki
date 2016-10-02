@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.2">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLSequenceAllInOne</id>
+    <coordinates>
+      <x>0</x>
+      <y>0</y>
+      <w>610</w>
+      <h>1360</h>
+    </coordinates>
+    <panel_attributes>title=Gerenciar Categorias de Serviço
+obj=: Administrador~v ACTOR EXECUTION
+obj=: Sistema~s
+
+on=s
+combinedFragment=loop~cf s v; v: [adicionar]
+	v-&gt;&gt;&gt;s : 1.1: listarCategoriasServiço()
+	s.&gt;v : lista de categorias de serviços
+	v-&gt;&gt;&gt;s : 1.2: criarCategoriaServiço()
+	s.&gt;v : formulario
+	v-&gt;&gt;&gt;s : 1.3: salvarCategoriaServiço(nome, descrição, preço, imagem)
+	s.&gt;v : confirmação de salvamento;
+--;
+off=s
+
+on=s
+combinedFragment=loop~cf s v; v: [editar]
+	v-&gt;&gt;&gt;s : 2.1: listarCategoriasServiço()
+	s.&gt;v : lista de categorias de serviços
+	v-&gt;&gt;&gt;s : 2.2: editarCategoriaServiço(id)
+	s.&gt;v : formulario
+	v-&gt;&gt;&gt;s : 2.3: salvarCategoriaServiço(nome, descrição, preço, imagem)
+	s.&gt;v : confirmação de salvamento;--;
+off=s
+
+on=s
+combinedFragment=loop~cf s v; v: [remover]
+	v-&gt;&gt;&gt;s : 3.1: listarCategoriasServiço()
+	s.&gt;v : lista de categorias de serviços
+	v-&gt;&gt;&gt;s : 3.2: removerCategoriaServiço(id)
+	s.&gt;v : pedido de confirmação de exclusão
+	v-&gt;&gt;&gt;s : 3.3: confirmarExclusap(id)
+	s.&gt;v : confirmação de exclusão;--;
+off=s
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>
