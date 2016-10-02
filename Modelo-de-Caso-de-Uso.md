@@ -1,4 +1,4 @@
-### **Versão 0.3.4**
+### **Versão 0.3.5**
 
 ### Histórico da Revisão
 
@@ -13,6 +13,7 @@
 | 04/09/2016 | 0.3.2  | Corrigindo Diagrama de Caso de Uso             | Eduardo Vital |
 | 07/09/2016 | 0.3.3  | Alterando nome de Caso de Uso                  | Eduardo Vital |
 | 07/09/2016 | 0.3.4  | Criando link para especificação dos UCs        | Eduardo Vital |
+| 02/10/2016 | 0.3.5  | Atualizando diagrama de Caso de Uso            | Eduardo Vital |
 
 Introdução
 ==========
@@ -24,22 +25,21 @@ Para uma visão geral do dos requisitos funcionais macros do sistema, utilizou-s
 Diagrama de Caso de Uso
 =======================
 
-### Versão 2.1
+### Versão 2.4
 
-![Diagrama de Caso de Uso - v2.3](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagram_v2.3.png)
+![Diagrama de Caso de Uso - v2.3](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagrams/v2.4.png)
 
 ### Versões antigas
 
--	[Diagrama de Caso de Uso: versão 1.0](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagram_v1.0.png)
--	[Diagrama de Caso de Uso: versão 1.1](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagram_v1.1.png)
--	[Diagrama de Caso de Uso: versão 2.0](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagram_v2.0.png)
--	[Diagrama de Caso de Uso: versão 2.1](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagram_v2.1.png)
--	[Diagrama de Caso de Uso - v2.2](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagram_v2.2.png)
+-	[Diagrama de Caso de Uso - v1.0](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagrams/v1.0.png)
+-	[Diagrama de Caso de Uso - v1.1](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagrams/v1.1.png)
+-	[Diagrama de Caso de Uso - v2.0](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagrams/v2.0.png)
+-	[Diagrama de Caso de Uso - v2.1](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagrams/v2.1.png)
+-	[Diagrama de Caso de Uso - v2.2](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagrams/v2.2.png)
+-	[Diagrama de Caso de Uso - v2.3](https://github.com/vital-edu/sala-de-espera/wiki/images/user_case_diagrams/v2.3.png)
 
 Atores
 ======
-
-Bem vindo a wiki do Sala de Espera
 
 -	Visitante: ator que acessa o sistema sem estar logado.
 -	Usuário: ator que está logado no sistema

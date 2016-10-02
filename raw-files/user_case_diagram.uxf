@@ -5,7 +5,7 @@
     <id>UMLActor</id>
     <coordinates>
       <x>70</x>
-      <y>530</y>
+      <y>520</y>
       <w>80</w>
       <h>110</h>
     </coordinates>
@@ -17,7 +17,7 @@ bg=#4A235A</panel_attributes>
     <id>UMLActor</id>
     <coordinates>
       <x>80</x>
-      <y>260</y>
+      <y>250</y>
       <w>60</w>
       <h>110</h>
     </coordinates>
@@ -30,7 +30,7 @@ bg=green</panel_attributes>
     <id>UMLActor</id>
     <coordinates>
       <x>60</x>
-      <y>790</y>
+      <y>780</y>
       <w>100</w>
       <h>110</h>
     </coordinates>
@@ -41,19 +41,19 @@ bg=yellow</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>380</x>
+      <x>430</x>
       <y>240</y>
-      <w>100</w>
+      <w>70</w>
       <h>50</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;-</panel_attributes>
-    <additional_attributes>80.0;30.0;15.0;15.0</additional_attributes>
+    <additional_attributes>50.0;30.0;15.0;15.0</additional_attributes>
   </element>
   <element>
     <id>UMLUseCase</id>
     <coordinates>
       <x>510</x>
-      <y>600</y>
+      <y>590</y>
       <w>190</w>
       <h>40</h>
     </coordinates>
@@ -65,7 +65,7 @@ bg=blue</panel_attributes>
     <id>UMLUseCase</id>
     <coordinates>
       <x>220</x>
-      <y>340</y>
+      <y>330</y>
       <w>200</w>
       <h>50</h>
     </coordinates>
@@ -78,7 +78,7 @@ bg=blue</panel_attributes>
     <id>UMLUseCase</id>
     <coordinates>
       <x>460</x>
-      <y>770</y>
+      <y>760</y>
       <w>190</w>
       <h>40</h>
     </coordinates>
@@ -90,7 +90,7 @@ bg=blue</panel_attributes>
     <id>UMLActor</id>
     <coordinates>
       <x>270</x>
-      <y>900</y>
+      <y>890</y>
       <w>120</w>
       <h>110</h>
     </coordinates>
@@ -102,7 +102,7 @@ bg=red</panel_attributes>
     <id>UMLUseCase</id>
     <coordinates>
       <x>210</x>
-      <y>400</y>
+      <y>390</y>
       <w>150</w>
       <h>40</h>
     </coordinates>
@@ -114,7 +114,7 @@ bg=blue</panel_attributes>
     <id>UMLUseCase</id>
     <coordinates>
       <x>230</x>
-      <y>730</y>
+      <y>720</y>
       <w>160</w>
       <h>40</h>
     </coordinates>
@@ -125,8 +125,8 @@ bg=blue</panel_attributes>
   <element>
     <id>UMLUseCase</id>
     <coordinates>
-      <x>490</x>
-      <y>650</y>
+      <x>480</x>
+      <y>640</y>
       <w>170</w>
       <h>50</h>
     </coordinates>
@@ -138,7 +138,7 @@ bg=blue</panel_attributes>
     <id>UMLUseCase</id>
     <coordinates>
       <x>220</x>
-      <y>780</y>
+      <y>770</y>
       <w>160</w>
       <h>70</h>
     </coordinates>
@@ -151,7 +151,7 @@ bg=blue</panel_attributes>
     <id>UMLUseCase</id>
     <coordinates>
       <x>240</x>
-      <y>40</y>
+      <y>30</y>
       <w>160</w>
       <h>60</h>
     </coordinates>
@@ -164,7 +164,7 @@ bg=blue</panel_attributes>
     <id>UMLUseCase</id>
     <coordinates>
       <x>530</x>
-      <y>820</y>
+      <y>810</y>
       <w>180</w>
       <h>40</h>
     </coordinates>
@@ -175,8 +175,8 @@ bg=blue</panel_attributes>
   <element>
     <id>UMLUseCase</id>
     <coordinates>
-      <x>260</x>
-      <y>120</y>
+      <x>330</x>
+      <y>100</y>
       <w>180</w>
       <h>40</h>
     </coordinates>
@@ -188,7 +188,7 @@ bg=blue</panel_attributes>
     <id>UMLUseCase</id>
     <coordinates>
       <x>210</x>
-      <y>500</y>
+      <y>490</y>
       <w>170</w>
       <h>60</h>
     </coordinates>
@@ -200,7 +200,7 @@ bg=blue</panel_attributes>
     <id>UMLObject</id>
     <coordinates>
       <x>40</x>
-      <y>400</y>
+      <y>390</y>
       <w>140</w>
       <h>90</h>
     </coordinates>
@@ -216,7 +216,7 @@ bg=#D5D8DC</panel_attributes>
     <id>UMLActor</id>
     <coordinates>
       <x>60</x>
-      <y>30</y>
+      <y>20</y>
       <w>80</w>
       <h>120</h>
     </coordinates>
@@ -229,7 +229,7 @@ bg=orange
     <id>UMLUseCase</id>
     <coordinates>
       <x>510</x>
-      <y>430</y>
+      <y>420</y>
       <w>190</w>
       <h>40</h>
     </coordinates>
@@ -242,7 +242,7 @@ bg=blue</panel_attributes>
     <coordinates>
       <x>200</x>
       <y>0</y>
-      <w>530</w>
+      <w>540</w>
       <h>870</h>
     </coordinates>
     <panel_attributes>Sala de Espera
@@ -254,8 +254,8 @@ layer=-1</panel_attributes>
   <element>
     <id>UMLUseCase</id>
     <coordinates>
-      <x>230</x>
-      <y>270</y>
+      <x>260</x>
+      <y>260</y>
       <w>160</w>
       <h>60</h>
     </coordinates>
@@ -268,7 +268,7 @@ bg=blue</panel_attributes>
     <id>UMLUseCase</id>
     <coordinates>
       <x>420</x>
-      <y>720</y>
+      <y>710</y>
       <w>200</w>
       <h>40</h>
     </coordinates>
@@ -280,7 +280,7 @@ bg=blue</panel_attributes>
     <id>UMLUseCase</id>
     <coordinates>
       <x>540</x>
-      <y>340</y>
+      <y>330</y>
       <w>170</w>
       <h>40</h>
     </coordinates>
@@ -292,7 +292,7 @@ bg=blue</panel_attributes>
     <id>UMLUseCase</id>
     <coordinates>
       <x>230</x>
-      <y>580</y>
+      <y>570</y>
       <w>180</w>
       <h>60</h>
     </coordinates>
@@ -305,31 +305,31 @@ bg=blue</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>120</x>
-      <y>40</y>
-      <w>160</w>
-      <h>120</h>
+      <y>30</y>
+      <w>230</w>
+      <h>110</h>
     </coordinates>
     <panel_attributes>lt=-
 fg=orange</panel_attributes>
-    <additional_attributes>10.0;10.0;140.0;100.0</additional_attributes>
+    <additional_attributes>10.0;10.0;210.0;90.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>120</x>
-      <y>40</y>
-      <w>130</w>
+      <y>30</y>
+      <w>160</w>
       <h>280</h>
     </coordinates>
     <panel_attributes>lt=-
 fg=orange</panel_attributes>
-    <additional_attributes>10.0;10.0;110.0;260.0</additional_attributes>
+    <additional_attributes>10.0;10.0;140.0;260.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>120</x>
-      <y>40</y>
+      <y>30</y>
       <w>160</w>
       <h>30</h>
     </coordinates>
@@ -341,19 +341,19 @@ fg=orange</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>120</x>
-      <y>40</y>
-      <w>150</w>
-      <h>200</h>
+      <y>30</y>
+      <w>200</w>
+      <h>210</h>
     </coordinates>
     <panel_attributes>lt=-
 fg=orange</panel_attributes>
-    <additional_attributes>10.0;10.0;130.0;178.0</additional_attributes>
+    <additional_attributes>10.0;10.0;180.0;188.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>130</x>
-      <y>270</y>
+      <y>260</y>
       <w>110</w>
       <h>110</h>
     </coordinates>
@@ -365,7 +365,7 @@ fg=green</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>130</x>
-      <y>60</y>
+      <y>50</y>
       <w>130</w>
       <h>240</h>
     </coordinates>
@@ -377,7 +377,7 @@ fg=green</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>410</x>
-      <y>340</y>
+      <y>330</y>
       <w>150</w>
       <h>40</h>
     </coordinates>
@@ -389,7 +389,7 @@ fg=green</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>600</x>
-      <y>370</y>
+      <y>360</y>
       <w>90</w>
       <h>80</h>
     </coordinates>
@@ -401,7 +401,7 @@ fg=green</panel_attributes>
   <element>
     <id>UMLUseCase</id>
     <coordinates>
-      <x>250</x>
+      <x>300</x>
       <y>200</y>
       <w>190</w>
       <h>60</h>
@@ -414,7 +414,7 @@ bg=blue</panel_attributes>
   <element>
     <id>UMLUseCase</id>
     <coordinates>
-      <x>460</x>
+      <x>480</x>
       <y>250</y>
       <w>140</w>
       <h>60</h>
@@ -428,30 +428,30 @@ bg=blue</panel_attributes>
     <coordinates>
       <x>390</x>
       <y>280</y>
-      <w>90</w>
-      <h>90</h>
+      <w>110</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;-</panel_attributes>
-    <additional_attributes>70.0;10.0;10.0;70.0</additional_attributes>
+    <additional_attributes>90.0;10.0;10.0;60.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>330</x>
-      <y>150</y>
+      <x>400</x>
+      <y>130</y>
       <w>100</w>
-      <h>70</h>
+      <h>90</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 &lt;&lt;extends&gt;&gt;
 </panel_attributes>
-    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;70.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>UMLUseCase</id>
     <coordinates>
-      <x>450</x>
-      <y>40</y>
+      <x>470</x>
+      <y>30</y>
       <w>160</w>
       <h>60</h>
     </coordinates>
@@ -463,30 +463,30 @@ bg=blue</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>380</x>
-      <y>60</y>
-      <w>90</w>
+      <y>50</y>
+      <w>110</w>
       <h>30</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;-</panel_attributes>
-    <additional_attributes>70.0;10.0;15.0;10.0</additional_attributes>
+    <additional_attributes>90.0;10.0;15.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>520</x>
-      <y>90</y>
+      <x>540</x>
+      <y>80</y>
       <w>90</w>
-      <h>180</h>
+      <h>190</h>
     </coordinates>
     <panel_attributes>lt=.&gt;
 &lt;&lt;include&gt;&gt;</panel_attributes>
-    <additional_attributes>10.0;160.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;170.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>600</x>
-      <y>60</y>
+      <x>620</x>
+      <y>50</y>
       <w>120</w>
       <h>300</h>
     </coordinates>
@@ -498,7 +498,7 @@ bg=blue</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>600</x>
-      <y>460</y>
+      <y>450</y>
       <w>90</w>
       <h>160</h>
     </coordinates>
@@ -511,7 +511,7 @@ bg=blue</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>170</x>
-      <y>440</y>
+      <y>430</y>
       <w>360</w>
       <h>30</h>
     </coordinates>
@@ -522,7 +522,7 @@ bg=blue</panel_attributes>
     <id>UMLUseCase</id>
     <coordinates>
       <x>230</x>
-      <y>650</y>
+      <y>640</y>
       <w>180</w>
       <h>60</h>
     </coordinates>
@@ -535,18 +535,18 @@ bg=blue</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>390</x>
-      <y>670</y>
-      <w>120</w>
+      <y>660</y>
+      <w>110</w>
       <h>30</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;-</panel_attributes>
-    <additional_attributes>100.0;10.0;15.0;10.0</additional_attributes>
+    <additional_attributes>90.0;10.0;15.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>130</x>
-      <y>270</y>
+      <y>260</y>
       <w>100</w>
       <h>170</h>
     </coordinates>
@@ -558,18 +558,18 @@ fg=green</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>390</x>
-      <y>600</y>
-      <w>130</w>
+      <y>590</y>
+      <w>120</w>
       <h>90</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;-</panel_attributes>
-    <additional_attributes>110.0;62.0;15.0;10.0</additional_attributes>
+    <additional_attributes>100.0;62.0;15.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>130</x>
-      <y>540</y>
+      <y>530</y>
       <w>120</w>
       <h>230</h>
     </coordinates>
@@ -581,7 +581,7 @@ fg=#7D3C98</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>130</x>
-      <y>540</y>
+      <y>530</y>
       <w>120</w>
       <h>90</h>
     </coordinates>
@@ -593,7 +593,7 @@ fg=#7D3C98</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>130</x>
-      <y>540</y>
+      <y>530</y>
       <w>120</w>
       <h>160</h>
     </coordinates>
@@ -605,7 +605,7 @@ fg=#7D3C98</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>130</x>
-      <y>510</y>
+      <y>500</y>
       <w>100</w>
       <h>60</h>
     </coordinates>
@@ -617,7 +617,7 @@ fg=#7D3C98</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>130</x>
-      <y>800</y>
+      <y>790</y>
       <w>110</w>
       <h>30</h>
     </coordinates>
@@ -629,7 +629,7 @@ fg=yellow</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>350</x>
-      <y>740</y>
+      <y>730</y>
       <w>110</w>
       <h>200</h>
     </coordinates>
@@ -641,7 +641,7 @@ fg=red</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>350</x>
-      <y>790</y>
+      <y>780</y>
       <w>150</w>
       <h>150</h>
     </coordinates>
@@ -653,7 +653,7 @@ fg=red</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>350</x>
-      <y>830</y>
+      <y>820</y>
       <w>200</w>
       <h>110</h>
     </coordinates>
@@ -665,7 +665,7 @@ fg=red</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>10</x>
-      <y>540</y>
+      <y>530</y>
       <w>90</w>
       <h>30</h>
     </coordinates>
@@ -676,7 +676,7 @@ fg=red</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>10</x>
-      <y>270</y>
+      <y>260</y>
       <w>90</w>
       <h>300</h>
     </coordinates>
@@ -687,7 +687,7 @@ fg=red</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>10</x>
-      <y>540</y>
+      <y>530</y>
       <w>90</w>
       <h>290</h>
     </coordinates>
@@ -698,7 +698,7 @@ fg=red</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>100</x>
-      <y>880</y>
+      <y>870</y>
       <w>220</w>
       <h>60</h>
     </coordinates>
@@ -709,7 +709,7 @@ fg=red</panel_attributes>
     <id>UMLNote</id>
     <coordinates>
       <x>430</x>
-      <y>480</y>
+      <y>470</y>
       <w>140</w>
       <h>110</h>
     </coordinates>
@@ -725,12 +725,38 @@ bg=#EDBB99
     <id>Relation</id>
     <coordinates>
       <x>370</x>
-      <y>510</y>
+      <y>500</y>
       <w>80</w>
       <h>40</h>
     </coordinates>
     <panel_attributes>lt=..()
 </panel_attributes>
     <additional_attributes>60.0;20.0;10.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>210</x>
+      <y>50</y>
+      <w>100</w>
+      <h>310</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+&lt;&lt;extends&gt;&gt;
+</panel_attributes>
+    <additional_attributes>20.0;290.0;10.0;10.0;30.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>260</x>
+      <y>70</y>
+      <w>120</w>
+      <h>150</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+&lt;&lt;extends&gt;&gt;
+</panel_attributes>
+    <additional_attributes>100.0;130.0;100.0;80.0;10.0;80.0;10.0;10.0</additional_attributes>
   </element>
 </diagram>
