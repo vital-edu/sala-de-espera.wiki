@@ -15,6 +15,7 @@ Modelagem de Negócio
 --------------------
 
 -	[Modelo de Domínio](Modelo-de-Domínio)
+-	[Modelo iStar](Modelo-iStar)
 
 Gerência de Projeto
 -------------------
