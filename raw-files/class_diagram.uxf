@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.2">
+  <zoom_level>7</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>819</x>
+      <y>91</y>
+      <w>189</w>
+      <h>91</h>
+    </coordinates>
+    <panel_attributes>*Role*
+--
+- name: string
+- resource_type: string
+- resource_id: integer
+- created_at: datetime
+- updated_at: datetime
+--
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>560</x>
+      <y>252</y>
+      <w>189</w>
+      <h>336</h>
+    </coordinates>
+    <panel_attributes>*User*
+--
+- id: integer
+- name: string
+- email: string = ""
+- cpf: string
+- rg: string
+- score: integer = 0
+- encrypted_password: string = ""
+- reset_password_token: string
+- reset_password_sent_at: datetime
+- remember_created_at: datetime
+- sign_in_count: integer = 0
+- current_sign_in_at: datetime
+- last_sign_in_at: datetime
+- current_sign_in_ip: inet
+- last_sign_in_ip: inet
+- confirmation_token: string
+- confirmed_at: datetime
+- confirmation_sent_at: datetime
+- unconfirmed_email: string
+- failed_attempts: integer = 0
+- unlock_token: string
+- locked_at: datetime
+- password_salt: string
+- created_at: datetime
+- updated_at: datetime
+--
+- set_client_role()
+- set_employee_role()
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>742</x>
+      <y>273</y>
+      <w>91</w>
+      <h>28</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+m1=1
+m2=*</panel_attributes>
+    <additional_attributes>10.0;10.0;110.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>280</x>
+      <y>252</y>
+      <w>224</w>
+      <h>91</h>
+    </coordinates>
+    <panel_attributes>*Service*
+--
+- schedules_time: datetime
+- status: integer
+- created_at: datetime
+- updated_at: datetime
+--
+- scheduled_time_cannot_be_in_the_past()
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>819</x>
+      <y>245</y>
+      <w>189</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>*UserRoles*
+--
+- user_id: integer
+- role_id: integer
+--
+
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>910</x>
+      <y>175</y>
+      <w>21</w>
+      <h>84</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+m1=*
+m2=1</panel_attributes>
+    <additional_attributes>10.0;100.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>497</x>
+      <y>280</y>
+      <w>77</w>
+      <h>28</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+m1=*
+m2=1</panel_attributes>
+    <additional_attributes>10.0;10.0;90.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>0</x>
+      <y>252</y>
+      <w>189</w>
+      <h>154</h>
+    </coordinates>
+    <panel_attributes>*ServiceCategory*
+--
+- name: string
+- description: text
+- price: decimal
+- image_file_name: string
+- image_content_type: string
+- image_file_size: integer
+- image_updated_at: datetime
+- created_at: datetime
+- updated_at: datetime
+--
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>182</x>
+      <y>280</y>
+      <w>112</w>
+      <h>28</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+m1=1
+m2=*</panel_attributes>
+    <additional_attributes>10.0;10.0;140.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>0</x>
+      <y>84</y>
+      <w>189</w>
+      <h>133</h>
+    </coordinates>
+    <panel_attributes>*ServiceCategoryController*
+--
+- params
+--
++ index()
++ show(Hash params)
++ new()
++ create(Hash params)
++ update(Hash params)
++ destroy
+- set_service_category()
+- service_category_params()</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>294</x>
+      <y>91</y>
+      <w>189</w>
+      <h>126</h>
+    </coordinates>
+    <panel_attributes>*ServiceController*
+--
+- params
+--
++ index()
++ show(Hash params)
++ new()
++ create(Hash params)
++ update(Hash params)
++ destroy
+- set_service()
+- service_params()</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>560</x>
+      <y>91</y>
+      <w>189</w>
+      <h>126</h>
+    </coordinates>
+    <panel_attributes>*UserController*
+--
+- params
+--
++ index()
++ show(Hash params)
++ new()
++ create(Hash params)
++ update(Hash params)
++ destroy
+- set_user()
+- user_params()</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>77</x>
+      <y>210</y>
+      <w>21</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>378</x>
+      <y>210</y>
+      <w>21</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>644</x>
+      <y>210</y>
+      <w>21</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>819</x>
+      <y>0</y>
+      <w>189</w>
+      <h>49</h>
+    </coordinates>
+    <panel_attributes>*Ability*
+--
+
+--
+initialize(User user)
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>910</x>
+      <y>42</y>
+      <w>21</w>
+      <h>63</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;70.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>392</x>
+      <y>504</y>
+      <w>105</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>*Conquista*
+--
+- nome: string
+- emblema: image
+- pontuação: integer</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>490</x>
+      <y>532</y>
+      <w>84</w>
+      <h>28</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+m1=*
+m2=1</panel_attributes>
+    <additional_attributes>10.0;10.0;100.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>280</x>
+      <y>427</y>
+      <w>98</w>
+      <h>70</h>
+    </coordinates>
+    <panel_attributes>*Avaliação*
+--
+titulo: string
+corpo: text
+nota: Double
+data: datetime
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>371</x>
+      <y>455</y>
+      <w>203</w>
+      <h>28</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+m1=*
+m2=1</panel_attributes>
+    <additional_attributes>10.0;10.0;270.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>322</x>
+      <y>336</y>
+      <w>21</w>
+      <h>112</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+m1=*
+m2=1</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;140.0</additional_attributes>
+  </element>
+</diagram>

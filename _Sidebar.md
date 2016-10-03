@@ -26,6 +26,7 @@ Análise e Design
 ----------------
 
 -	[Diagramas de Sequência](Diagramas-de-Sequência)
+-	[Diagrama de Classes](Diagrama-de-Classes)
 
 Reuniões
 --------
