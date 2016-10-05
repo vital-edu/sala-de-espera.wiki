@@ -180,9 +180,9 @@ m2=*</panel_attributes>
     <id>UMLClass</id>
     <coordinates>
       <x>0</x>
-      <y>84</y>
+      <y>77</y>
       <w>189</w>
-      <h>133</h>
+      <h>140</h>
     </coordinates>
     <panel_attributes>*ServiceCategoryController*
 --
@@ -191,6 +191,7 @@ m2=*</panel_attributes>
 + index()
 + show(Hash params)
 + new()
++ edit()
 + create(Hash params)
 + update(Hash params)
 + destroy
@@ -202,9 +203,9 @@ m2=*</panel_attributes>
     <id>UMLClass</id>
     <coordinates>
       <x>294</x>
-      <y>91</y>
+      <y>77</y>
       <w>189</w>
-      <h>126</h>
+      <h>140</h>
     </coordinates>
     <panel_attributes>*ServiceController*
 --
@@ -213,6 +214,7 @@ m2=*</panel_attributes>
 + index()
 + show(Hash params)
 + new()
++ edit()
 + create(Hash params)
 + update(Hash params)
 + destroy
@@ -223,10 +225,10 @@ m2=*</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>560</x>
-      <y>91</y>
+      <x>819</x>
+      <y>308</y>
       <w>189</w>
-      <h>126</h>
+      <h>140</h>
     </coordinates>
     <panel_attributes>*UserController*
 --
@@ -235,6 +237,7 @@ m2=*</panel_attributes>
 + index()
 + show(Hash params)
 + new()
++ edit()
 + create(Hash params)
 + update(Hash params)
 + destroy
@@ -267,13 +270,13 @@ m2=*</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>644</x>
-      <y>210</y>
-      <w>21</w>
-      <h>56</h>
+      <x>742</x>
+      <y>364</y>
+      <w>91</w>
+      <h>21</h>
     </coordinates>
     <panel_attributes>lt=-&gt;</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+    <additional_attributes>110.0;10.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
@@ -373,5 +376,39 @@ m2=1</panel_attributes>
 m1=*
 m2=1</panel_attributes>
     <additional_attributes>10.0;10.0;10.0;140.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>819</x>
+      <y>462</y>
+      <w>189</w>
+      <h>126</h>
+    </coordinates>
+    <panel_attributes>*EmployeeController*
+--
+- params
+--
++ index()
++ show(Hash params)
++ new()
++ edit()
++ create(Hash params)
++ update(Hash params)
++ destroy
+- set_employee()
+- employee_params()</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>742</x>
+      <y>518</y>
+      <w>91</w>
+      <h>21</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;</panel_attributes>
+    <additional_attributes>110.0;10.0;10.0;10.0</additional_attributes>
   </element>
 </diagram>
